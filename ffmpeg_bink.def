@@ -1,0 +1,25 @@
+; ffmpeg_bink.dll's exports: the FFmpeg functions the game's startup movie player calls, by name.
+LIBRARY ffmpeg_bink
+EXPORTS
+    av_find_best_stream
+    av_frame_alloc
+    av_frame_free
+    av_freep
+    av_malloc
+    av_packet_alloc
+    av_packet_free
+    av_packet_move_ref
+    av_packet_unref
+    av_read_frame
+    avcodec_alloc_context3
+    avcodec_find_decoder
+    avcodec_free_context
+    avcodec_open2
+    avcodec_parameters_to_context
+    avcodec_receive_frame
+    avcodec_send_packet
+    avformat_alloc_context
+    avformat_close_input
+    avformat_open_input
+    avio_alloc_context
+    avio_context_free
